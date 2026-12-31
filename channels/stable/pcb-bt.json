@@ -1,0 +1,10 @@
+{
+  "version": "revA-4layer-59-ga0c2ebe",
+  "build": 68,
+  "channel": "stable",
+  "board": "pcb-bt",
+  "url": "https://raw.githubusercontent.com/CraigBorrows/audiobox-firmware/main/firmware/pcb-bt/audiobox-pcb-bt-revA-4layer-59-ga0c2ebe.bin",
+  "sha256": "285b0ccbe74d48c7f93f9cc2bb675c1b1aaba04faea8da9fef4051174d4d832a",
+  "size": 2393440,
+  "notes": "Big folders start playing right away. Add a Wi-Fi network by scanning its QR code. Check for updates from the web."
+}
