@@ -1,10 +1,10 @@
 {
-  "version": "revA-4layer-60-g7b6c984",
-  "build": 69,
+  "version": "revA-4layer-62-gf84a481",
+  "build": 71,
   "channel": "stable",
   "board": "pcb-bt",
-  "url": "https://raw.githubusercontent.com/CraigBorrows/audiobox-firmware/main/firmware/pcb-bt/audiobox-pcb-bt-revA-4layer-60-g7b6c984.bin",
-  "sha256": "1f560a92e8001761e213c54ff85136a47a891bc78b142da25eacae46e05d10eb",
-  "size": 2393440,
-  "notes": "Test update: nothing new, just trying out Check for updates."
+  "url": "https://raw.githubusercontent.com/CraigBorrows/audiobox-firmware/main/firmware/pcb-bt/audiobox-pcb-bt-revA-4layer-62-gf84a481.bin",
+  "sha256": "9b2760f21d7f3294682febf47f2b17e9b199735800c21e51e3932266295fe82c",
+  "size": 2395744,
+  "notes": "Status page shows shuffle and has a button to switch it. Podcast cards can shuffle. Controls page dropdowns stay open."
 }
